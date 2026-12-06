@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lerkin9898-shav.github.io/swift-sliding-doors/sitemap.xml
