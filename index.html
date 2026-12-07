@@ -16,7 +16,7 @@
   <meta property="og:description" content="Save thousands vs full replacement. 8+ years of hands-on sliding door repair experience serving Treasure Coast and Palm Beach, Florida.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lerkin9898-shav.github.io/swift-sliding-doors/">
-  <meta property="og:image" content="images/logo-dark.webp">
+  <meta property="og:image" content="images/logo-light.webp">
 
   <!-- Local Business Schema -->
   <script type="application/ld+json">
@@ -27,8 +27,8 @@
     "description": "Expert sliding door repair and maintenance serving Treasure Coast and Palm Beach, Florida. Roller replacement, track repair, lock repair, glass replacement, and more.",
     "telephone": "+17724806153",
     "url": "https://lerkin9898-shav.github.io/swift-sliding-doors/",
-    "logo": "https://lerkin9898-shav.github.io/swift-sliding-doors/images/logo-dark.webp",
-    "image": "https://lerkin9898-shav.github.io/swift-sliding-doors/images/logo-dark.webp",
+    "logo": "https://lerkin9898-shav.github.io/swift-sliding-doors/images/logo-light.webp",
+    "image": "https://lerkin9898-shav.github.io/swift-sliding-doors/images/logo-light.webp",
     "priceRange": "$$",
     "openingHoursSpecification": [
       {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "07:00", "closes": "20:00"}
@@ -70,6 +70,9 @@
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
+  <!-- Leaflet (map) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
   <!-- AOS -->
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
@@ -81,10 +84,11 @@
   <nav id="navbar" aria-label="Main navigation">
     <div class="nav-container">
       <a href="#hero" class="nav-logo" aria-label="Swift Sliding Doors Home">
-        <img src="images/logo-dark.webp" alt="Swift Sliding Doors Logo" width="150" height="60">
+        <img src="images/logo-light.webp" alt="Swift Sliding Doors Logo" width="150" height="60">
       </a>
       <div class="nav-links" id="navLinks">
         <a href="#services">Services</a>
+        <a href="#about">About</a>
         <a href="#why-us">Why Us</a>
         <a href="#areas">Areas</a>
         <a href="#testimonials">Reviews</a>
@@ -95,10 +99,6 @@
           <i class="fa fa-phone" aria-hidden="true"></i>
           (772) 480-6153
         </a>
-        <a href="https://wa.link/cs4ojo" target="_blank" rel="noopener" class="btn-whatsapp nav-wa" aria-label="WhatsApp Swift Sliding Doors">
-          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-          WhatsApp
-        </a>
       </div>
       <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -106,6 +106,7 @@
     </div>
     <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
       <a href="#services">Services</a>
+      <a href="#about">About</a>
       <a href="#why-us">Why Us</a>
       <a href="#areas">Service Areas</a>
       <a href="#testimonials">Reviews</a>
@@ -121,7 +122,9 @@
 
   <!-- ===== HERO ===== -->
   <section id="hero" aria-label="Hero section">
-    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-bg" aria-hidden="true">
+      <img src="images/COVER%20WEBSITE%20.jpeg" alt="" class="hero-cover-img" loading="eager">
+    </div>
     <div class="hero-particles" id="particles" aria-hidden="true"></div>
     <div class="hero-content">
       <div class="hero-badge" data-aos="fade-down" data-aos-duration="800">
@@ -192,46 +195,78 @@
         <p>Professional sliding door repair and window services across Treasure Coast and Palm Beach County, FL</p>
       </div>
       <div class="services-grid">
+
         <article class="service-card" data-aos="fade-up" data-aos-delay="0">
-          <div class="service-icon" aria-hidden="true"><i class="fa fa-door-open"></i></div>
-          <h3>Sliding Door Repair</h3>
-          <p>Full diagnosis and repair for all sliding door issues. We fix what others replace, saving you thousands in Treasure Coast and Palm Beach.</p>
+          <div class="service-img">
+            <img src="images/DOOR.png" alt="Sliding Door Repair - Swift Sliding Doors" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Sliding Door Repair</h3>
+            <p>Full diagnosis and repair for all sliding door issues. We fix what others replace, saving you thousands in Treasure Coast and Palm Beach.</p>
+          </div>
         </article>
-        <article class="service-card" data-aos="fade-up" data-aos-delay="80">
-          <div class="service-icon" aria-hidden="true"><i class="fa fa-rotate"></i></div>
-          <h3>Roller Replacement</h3>
-          <p>Worn-out rollers are the number one cause of hard-to-open sliding doors. We replace all roller types on-site, same day.</p>
+
+        <article class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-img">
+            <img src="images/IMPACT.png" alt="Impact Door Repair - Swift Sliding Doors" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Impact Door Repair</h3>
+            <p>Specialized repair for impact-rated sliding doors. We restore smooth operation and full hurricane protection for your home.</p>
+          </div>
         </article>
-        <article class="service-card" data-aos="fade-up" data-aos-delay="160">
-          <div class="service-icon" aria-hidden="true"><i class="fa fa-ruler-horizontal"></i></div>
-          <h3>Track Repair &amp; Replacement</h3>
-          <p>Bent or damaged tracks repaired or replaced. Expert sliding door track repair across Palm Beach and Treasure Coast, FL.</p>
+
+        <article class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-img">
+            <img src="images/ROLLER.png" alt="Roller Replacement - Swift Sliding Doors" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Roller Replacement</h3>
+            <p>Worn-out rollers are the number one cause of hard-to-open sliding doors. We use only the highest-quality rollers on the market, because we believe that is the only way to do the job right.</p>
+          </div>
         </article>
-        <article class="service-card" data-aos="fade-up" data-aos-delay="240">
-          <div class="service-icon" aria-hidden="true"><i class="fa fa-lock"></i></div>
-          <h3>Lock Repair</h3>
-          <p>Faulty sliding door lock? We repair and replace locks for your home's security and peace of mind across South Florida.</p>
-        </article>
+
         <article class="service-card" data-aos="fade-up" data-aos-delay="0">
-          <div class="service-icon" aria-hidden="true"><i class="fa fa-layer-group"></i></div>
-          <h3>Glass Replacement</h3>
-          <p>Cracked, fogged, or broken glass panels replaced with precision. Standard and tempered glass available on Treasure Coast and Palm Beach.</p>
+          <div class="service-img">
+            <img src="images/TRACK .png" alt="Track Repair and Replacement - Swift Sliding Doors" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Track Repair &amp; Replacement</h3>
+            <p>Bent or damaged tracks repaired or replaced. Expert sliding door track repair across Palm Beach and Treasure Coast, FL.</p>
+          </div>
         </article>
-        <article class="service-card" data-aos="fade-up" data-aos-delay="80">
-          <div class="service-icon" aria-hidden="true"><i class="fa fa-shield-halved"></i></div>
-          <h3>Impact Glass Door Repair</h3>
-          <p>Specialized repair for impact-resistant glass doors. Essential protection for every Florida home in hurricane season.</p>
+
+        <article class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-img">
+            <img src="images/LOCK.png" alt="Lock Repair - Swift Sliding Doors" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Lock Repair</h3>
+            <p>Faulty sliding door lock? We repair and replace locks for your home's security and peace of mind across South Florida.</p>
+          </div>
         </article>
-        <article class="service-card" data-aos="fade-up" data-aos-delay="160">
-          <div class="service-icon" aria-hidden="true"><i class="fa fa-arrows-left-right"></i></div>
-          <h3>Pocket Door Repair</h3>
-          <p>Seamless pocket door repairs done right. We specialize in hard-to-reach door mechanisms with lasting results.</p>
+
+
+        <article class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-img">
+            <img src="images/POCKET.png" alt="Pocket Door Repair - Swift Sliding Doors" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Pocket Door Repair</h3>
+            <p>Seamless pocket door repairs done right. We specialize in hard-to-reach door mechanisms with lasting results.</p>
+          </div>
         </article>
-        <article class="service-card" data-aos="fade-up" data-aos-delay="240">
-          <div class="service-icon" aria-hidden="true"><i class="fa fa-window-maximize"></i></div>
-          <h3>Window Repair</h3>
-          <p>Window frame, glass, and hardware repairs. Serving homes throughout Treasure Coast and Palm Beach County, FL.</p>
+
+        <article class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-img">
+            <img src="images/WINDOW.png" alt="Window Repair - Swift Sliding Doors" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Window Repair</h3>
+            <p>Window frame, glass, and hardware repairs. Serving homes throughout Treasure Coast and Palm Beach County, FL.</p>
+          </div>
         </article>
+
       </div>
     </div>
   </section>
@@ -264,28 +299,87 @@
     </div>
   </section>
 
+  <!-- ===== ABOUT ===== -->
+  <section id="about" aria-label="About Swift Sliding Doors">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Who We Are</span>
+        <h2>About <span class="gradient-text">Swift</span></h2>
+        <p>Local sliding door specialists with 8+ years of hands-on experience across South Florida.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text" data-aos="fade-right">
+          <p class="about-lead">We are Swift Sliding Doors, a local repair company focused on one mission: getting your door sliding like new, without the cost of a full replacement.</p>
+          <p>With over 8 years of hands-on experience, we have fixed hundreds of sliding doors across Treasure Coast and Palm Beach. We know Florida's specific challenges: salt air, humidity, heat, and hurricane-impact requirements.</p>
+          <p>We built this business on honesty. When we arrive, we tell you exactly what is wrong and what it costs to fix it. No pressure, no upsell, no unnecessary replacements.</p>
+          <div class="about-highlights">
+            <div class="about-highlight">
+              <i class="fa fa-circle-check" aria-hidden="true"></i>
+              <span>Free estimate on every visit</span>
+            </div>
+            <div class="about-highlight">
+              <i class="fa fa-circle-check" aria-hidden="true"></i>
+              <span>Same-day repairs in most cases</span>
+            </div>
+            <div class="about-highlight">
+              <i class="fa fa-circle-check" aria-hidden="true"></i>
+              <span>No unnecessary replacements</span>
+            </div>
+            <div class="about-highlight">
+              <i class="fa fa-circle-check" aria-hidden="true"></i>
+              <span>Transparent pricing, no hidden fees</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual" data-aos="fade-left" data-aos-delay="150">
+          <div class="about-card">
+            <div class="about-card-logo">
+              <img src="images/logo-light.webp" alt="Swift Sliding Doors" width="140" height="56" loading="lazy">
+            </div>
+            <div class="about-card-stats">
+              <div class="about-stat">
+                <span class="about-stat-num">8+</span>
+                <span class="about-stat-label">Years Experience</span>
+              </div>
+              <div class="about-stat-divider" aria-hidden="true"></div>
+              <div class="about-stat">
+                <span class="about-stat-num">500+</span>
+                <span class="about-stat-label">Doors Repaired</span>
+              </div>
+            </div>
+            <div class="about-card-quote">
+              <i class="fa fa-quote-left" aria-hidden="true"></i>
+              <p>Most repairs done same day. No replacement needed.</p>
+            </div>
+            <a href="tel:+17724806153" class="btn-primary full-width">
+              <i class="fa fa-phone" aria-hidden="true"></i>
+              Call for a Free Estimate
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== AREAS ===== -->
   <section id="areas" aria-label="Service areas">
     <div class="container">
       <div class="section-header" data-aos="fade-up">
         <span class="section-tag">Service Areas</span>
         <h2>Serving <span class="gradient-text">South Florida</span></h2>
-        <p>Sliding door repair across Treasure Coast and Palm Beach County, FL. Local. Reliable. Fast.</p>
+        <p>Sliding door repair across Treasure Coast and Palm Beach County, FL.</p>
       </div>
-      <div class="areas-grid" data-aos="fade-up" data-aos-delay="150">
-        <div class="area-tag"><i class="fa fa-location-dot" aria-hidden="true"></i> Stuart, FL</div>
-        <div class="area-tag"><i class="fa fa-location-dot" aria-hidden="true"></i> Port St. Lucie, FL</div>
-        <div class="area-tag"><i class="fa fa-location-dot" aria-hidden="true"></i> Jensen Beach, FL</div>
-        <div class="area-tag"><i class="fa fa-location-dot" aria-hidden="true"></i> Hobe Sound, FL</div>
-        <div class="area-tag"><i class="fa fa-location-dot" aria-hidden="true"></i> Palm City, FL</div>
-        <div class="area-tag"><i class="fa fa-location-dot" aria-hidden="true"></i> West Palm Beach, FL</div>
-        <div class="area-tag"><i class="fa fa-location-dot" aria-hidden="true"></i> Jupiter, FL</div>
-        <div class="area-tag"><i class="fa fa-location-dot" aria-hidden="true"></i> Palm Beach Gardens, FL</div>
-        <div class="area-tag"><i class="fa fa-location-dot" aria-hidden="true"></i> Vero Beach, FL</div>
-        <div class="area-tag"><i class="fa fa-location-dot" aria-hidden="true"></i> Fort Pierce, FL</div>
-        <div class="area-tag"><i class="fa fa-location-dot" aria-hidden="true"></i> Boynton Beach, FL</div>
-        <div class="area-tag"><i class="fa fa-location-dot" aria-hidden="true"></i> Lake Worth, FL</div>
+
+      <!-- Interactive Map -->
+      <div class="areas-map-wrap" data-aos="fade-up">
+        <div id="areas-map" aria-label="Service area map"></div>
+        <div class="map-legend">
+          <span class="map-legend-dot"></span>
+          Swift Sliding Doors Service Zone
+        </div>
       </div>
+
+
     </div>
   </section>
 
@@ -300,18 +394,28 @@
       <div class="steps-grid">
         <div class="step-card" data-aos="fade-up" data-aos-delay="0">
           <div class="step-number" aria-hidden="true">01</div>
-          <h3>Call or Text Us</h3>
-          <p>Reach out by phone or WhatsApp. Describe the issue and we will schedule a visit at your convenience, anywhere in Treasure Coast or Palm Beach.</p>
+          <h3>Contact Us &amp; Schedule</h3>
+          <p>Reach out and we will set up an appointment at your convenience. We come to you, anywhere in Treasure Coast or Palm Beach.</p>
+          <a href="tel:+17724806153" class="step-phone">
+            <i class="fa fa-phone" aria-hidden="true"></i>
+            (772) 480-6153
+          </a>
         </div>
-        <div class="step-card" data-aos="fade-up" data-aos-delay="150">
+        <div class="step-card step-card--featured" data-aos="fade-up" data-aos-delay="150">
           <div class="step-number" aria-hidden="true">02</div>
-          <h3>On-Site Diagnosis</h3>
-          <p>We arrive, inspect your sliding door, and give you a clear and honest quote before any work begins. No surprises, no hidden fees.</p>
+          <span class="free-badge">FREE ESTIMATE</span>
+          <h3>Diagnosis</h3>
+          <p>We arrive, inspect your sliding door, and give you a clear estimate before any work begins.</p>
         </div>
         <div class="step-card" data-aos="fade-up" data-aos-delay="300">
           <div class="step-number" aria-hidden="true">03</div>
           <h3>Expert Repair</h3>
           <p>We repair your door on-site using professional tools and quality parts. Most sliding door repairs are completed the same day.</p>
+        </div>
+        <div class="step-card" data-aos="fade-up" data-aos-delay="450">
+          <div class="step-number" aria-hidden="true">04</div>
+          <h3>5-Year Warranty</h3>
+          <p>We stand behind our work. Every repair comes with a 5-year warranty so you can enjoy your door with complete peace of mind.</p>
         </div>
       </div>
     </div>
@@ -452,7 +556,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="#hero" aria-label="Swift Sliding Doors Home">
-            <img src="images/logo-dark.webp" alt="Swift Sliding Doors" width="160" height="65" loading="lazy">
+            <img src="images/logo-light.webp" alt="Swift Sliding Doors" width="160" height="65" loading="lazy">
           </a>
           <p>Expert sliding door repair serving Treasure Coast and Palm Beach, Florida. 8+ years of hands-on experience saving homeowners thousands.</p>
           <div class="footer-contact-links">
@@ -480,27 +584,111 @@
         <div class="footer-areas">
           <h4>Service Areas</h4>
           <ul>
-            <li>Stuart, FL</li>
-            <li>Port St. Lucie, FL</li>
-            <li>Jensen Beach, FL</li>
-            <li>West Palm Beach, FL</li>
-            <li>Jupiter, FL</li>
-            <li>Palm Beach Gardens, FL</li>
-            <li>Hobe Sound, FL</li>
-            <li>Vero Beach, FL</li>
+            <li>Treasure Coast, FL</li>
+            <li>Palm Beach County, FL</li>
+            <li>& Surrounding Areas</li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <p>&copy; 2025 Swift Sliding Doors. All rights reserved. | Sliding Door Repair Treasure Coast &amp; Palm Beach, FL</p>
+        <div class="footer-legal-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <span aria-hidden="true">|</span>
+          <a href="terms.html">Terms of Service</a>
+        </div>
       </div>
     </div>
   </footer>
+
+  <!-- ===== STICKY CTA ===== -->
+  <div class="sticky-cta" id="stickyCta" aria-label="Call for a free estimate">
+    <a href="tel:+17724806153" class="sticky-cta-btn">
+      <i class="fa fa-phone" aria-hidden="true"></i>
+      Call Us for a Free Estimate
+    </a>
+  </div>
 
   <!-- Scripts -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+  (function initAreasMap() {
+    var mapEl = document.getElementById('areas-map');
+    if (!mapEl) return;
+
+    var map = L.map('areas-map', {
+      center: [27.1, -80.28],
+      zoom: 10,
+      scrollWheelZoom: false,
+      zoomControl: true,
+      attributionControl: true
+    });
+
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+      attribution: 'Tiles &copy; <a href="https://www.esri.com/">Esri</a>',
+      maxZoom: 16
+    }).addTo(map);
+
+    var serviceCircle = L.circle([27.1, -80.28], {
+      color: '#CC0000',
+      fillColor: '#CC0000',
+      fillOpacity: 0.1,
+      weight: 2.5,
+      dashArray: '8,4',
+      radius: 72000
+    }).addTo(map);
+
+    map.fitBounds(serviceCircle.getBounds(), { padding: [30, 30] });
+
+    function makePin(label) {
+      return L.divIcon({
+        html: '<div class="lf-pin"><div class="lf-pin-dot"></div><div class="lf-pin-label">' + label + '</div></div>',
+        className: '',
+        iconAnchor: [6, 6]
+      });
+    }
+
+    var cities = [
+      /* Treasure Coast - Indian River County */
+      { name: 'Vero Beach',          lat: 27.638, lng: -80.397 },
+      { name: 'Sebastian',           lat: 27.816, lng: -80.473 },
+      /* Treasure Coast - St. Lucie County */
+      { name: 'Fort Pierce',         lat: 27.447, lng: -80.326 },
+      { name: 'Port St. Lucie',      lat: 27.293, lng: -80.350 },
+      { name: 'Jensen Beach',        lat: 27.258, lng: -80.231 },
+      /* Treasure Coast - Martin County */
+      { name: 'Stuart',              lat: 27.197, lng: -80.253 },
+      { name: 'Palm City',           lat: 27.165, lng: -80.270 },
+      { name: 'Indiantown',          lat: 27.029, lng: -80.491 },
+      { name: 'Hobe Sound',          lat: 27.065, lng: -80.136 },
+      { name: 'Port Salerno',        lat: 27.137, lng: -80.197 },
+      /* Palm Beach County - North */
+      { name: 'Tequesta',            lat: 26.969, lng: -80.100 },
+      { name: 'Jupiter',             lat: 26.934, lng: -80.094 },
+      { name: 'Juno Beach',          lat: 26.879, lng: -80.052 },
+      { name: 'Palm Beach Gardens',  lat: 26.823, lng: -80.138 },
+      { name: 'North Palm Beach',    lat: 26.820, lng: -80.082 },
+      { name: 'Riviera Beach',       lat: 26.776, lng: -80.057 },
+      /* Palm Beach County - Central */
+      { name: 'West Palm Beach',     lat: 26.715, lng: -80.053 },
+      { name: 'Royal Palm Beach',    lat: 26.711, lng: -80.228 },
+      { name: 'Wellington',          lat: 26.659, lng: -80.268 },
+      { name: 'Lake Worth',          lat: 26.613, lng: -80.057 },
+      { name: 'Greenacres',          lat: 26.627, lng: -80.141 },
+      /* Palm Beach County - South */
+      { name: 'Boynton Beach',       lat: 26.532, lng: -80.091 },
+      { name: 'Delray Beach',        lat: 26.461, lng: -80.073 },
+      { name: 'Boca Raton',          lat: 26.368, lng: -80.128 }
+    ];
+
+    cities.forEach(function(c) {
+      L.marker([c.lat, c.lng], { icon: makePin(c.name) }).addTo(map);
+    });
+  })();
+  </script>
   <script src="js/main.js"></script>
 </body>
 </html>

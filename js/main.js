@@ -173,6 +173,18 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   });
 });
 
+// === STICKY CTA ===
+const stickyCta = document.getElementById('stickyCta');
+if (stickyCta) {
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 400) {
+      stickyCta.classList.add('visible');
+    } else {
+      stickyCta.classList.remove('visible');
+    }
+  }, { passive: true });
+}
+
 // === ACTIVE NAV LINK ON SCROLL ===
 const sections = document.querySelectorAll('section[id]');
 const navLinks = document.querySelectorAll('.nav-links a');
