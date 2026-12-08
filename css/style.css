@@ -1617,7 +1617,7 @@ section { padding: 100px 0; }
 
 @media (max-width: 768px) {
   section { padding: 70px 0; }
-  #hero { padding-top: 10px; min-height: auto; padding-bottom: 48px; }
+  #hero { padding-top: 10px; min-height: auto; padding-bottom: 20px; }
 
   .nav-contact { display: none; }
   .mobile-menu-btn { display: flex; }
