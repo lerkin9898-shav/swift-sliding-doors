@@ -78,13 +78,13 @@ section { padding: 100px 0; }
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 16px 32px;
+  padding: 13px 26px;
   background: linear-gradient(135deg, var(--red), var(--red-dark));
   color: var(--white);
   border-radius: 50px;
   font-family: var(--font);
   font-weight: 700;
-  font-size: 1rem;
+  font-size: 0.92rem;
   letter-spacing: 0.3px;
   border: none;
   cursor: pointer;
@@ -503,6 +503,7 @@ section { padding: 100px 0; }
   color: var(--white);
   margin-bottom: 14px;
   letter-spacing: -0.5px;
+  text-wrap: balance;
   line-height: 1.1;
 }
 
@@ -827,7 +828,7 @@ section { padding: 100px 0; }
 
 .step-card {
   text-align: center;
-  padding: 42px 28px;
+  padding: 28px 20px;
   background: var(--dark-2);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -837,17 +838,17 @@ section { padding: 100px 0; }
 
 .step-card:hover {
   border-color: rgba(204,0,0,0.3);
-  transform: translateY(-6px);
-  box-shadow: 0 10px 35px rgba(204,0,0,0.1);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(204,0,0,0.1);
 }
 
 .step-number {
-  font-size: 3.5rem;
+  font-size: 2.2rem;
   font-weight: 900;
   color: var(--red);
   font-family: var(--font-2);
   line-height: 1;
-  margin-bottom: 20px;
+  margin-bottom: 14px;
   display: inline-block;
   position: relative;
 }
@@ -855,24 +856,24 @@ section { padding: 100px 0; }
 .step-number::after {
   content: '';
   position: absolute;
-  bottom: -8px; left: 50%;
+  bottom: -6px; left: 50%;
   transform: translateX(-50%);
-  width: 36px; height: 2px;
+  width: 28px; height: 2px;
   background: var(--red);
   border-radius: 2px;
 }
 
 .step-card h3 {
-  font-size: 1.2rem;
+  font-size: 1rem;
   font-weight: 700;
   color: var(--white);
-  margin: 18px 0 12px;
+  margin: 14px 0 8px;
 }
 
 .step-card p {
   color: var(--gray-light);
-  font-size: 0.9rem;
-  line-height: 1.75;
+  font-size: 0.85rem;
+  line-height: 1.65;
 }
 
 .step-phone {
@@ -1024,37 +1025,86 @@ section { padding: 100px 0; }
 .social-follow-grid {
   display: flex;
   justify-content: center;
-  gap: 32px;
-  flex-wrap: wrap;
+  gap: 20px;
+  flex-wrap: nowrap;
 }
 .social-follow-card {
   background: var(--dark-2);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 36px 48px;
+  padding: 28px 24px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 10px;
-  min-width: 220px;
+  gap: 8px;
+  flex: 1;
+  max-width: 240px;
+  animation: social-pulse 2.8s ease-in-out infinite;
+  transition: transform 0.2s, box-shadow 0.2s;
 }
+.social-follow-card:nth-child(2) {
+  animation-delay: 1.4s;
+}
+@keyframes social-pulse {
+  0%, 100% { transform: translateY(0); box-shadow: none; }
+  50% { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+}
+.social-follow-card:hover {
+  animation: none;
+  transform: translateY(-6px);
+}
+
+/* Instagram card */
+.social-follow-card.instagram {
+  border-color: rgba(225,48,108,0.35);
+}
+.social-follow-card.instagram .social-follow-icon {
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.social-follow-card.instagram .social-follow-btn {
+  background: linear-gradient(45deg, #f09433, #dc2743, #bc1888);
+  border: none;
+}
+.social-follow-card.instagram .social-follow-btn:hover {
+  opacity: 0.85;
+}
+
+/* Facebook card */
+.social-follow-card.facebook {
+  border-color: rgba(24,119,242,0.35);
+}
+.social-follow-card.facebook .social-follow-icon {
+  color: #1877F2;
+}
+.social-follow-card.facebook .social-follow-btn {
+  background: #1877F2;
+  border: none;
+}
+.social-follow-card.facebook .social-follow-btn:hover {
+  background: #1464d3;
+}
+
 .social-follow-icon {
-  font-size: 2.4rem;
-  color: var(--red-light);
+  font-size: 2.2rem;
 }
 .social-follow-name {
-  font-size: 1.1rem;
+  font-size: 1rem;
   font-weight: 700;
   color: var(--white);
 }
 .social-follow-handle {
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   color: var(--gray);
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 .social-follow-btn {
-  font-size: 0.88rem;
-  padding: 10px 28px;
+  font-size: 0.85rem;
+  padding: 9px 24px;
+  width: 100%;
+  text-align: center;
+  border-radius: 50px;
 }
 
 /* Footer social icons */
@@ -1556,7 +1606,7 @@ section { padding: 100px 0; }
 
 @media (max-width: 768px) {
   section { padding: 70px 0; }
-  #hero { padding-top: 40px; }
+  #hero { padding-top: 10px; }
 
   .nav-contact { display: none; }
   .mobile-menu-btn { display: flex; }
