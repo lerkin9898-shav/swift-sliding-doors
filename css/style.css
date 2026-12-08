@@ -500,12 +500,14 @@ section { padding: 100px 0; }
 #services { background: var(--dark); }
 
 .services-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 24px;
 }
 
 .service-card {
+  flex: 0 0 calc(25% - 18px);
   background: var(--dark-2);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -1466,24 +1468,24 @@ section { padding: 100px 0; }
 
 /* === RESPONSIVE === */
 @media (max-width: 1024px) {
-  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .service-card { flex: 0 0 calc(50% - 12px); }
   .nav-links { display: none; }
 }
 
 @media (max-width: 900px) {
-  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .service-card { flex: 0 0 calc(50% - 12px); }
 }
 
 @media (max-width: 768px) {
   section { padding: 70px 0; }
-  #hero { padding-top: 70px; }
+  #hero { padding-top: 40px; }
 
   .nav-contact { display: none; }
   .mobile-menu-btn { display: flex; }
 
   .stats-container { grid-template-columns: repeat(2, 1fr); gap: 24px; }
 
-  .services-grid { grid-template-columns: 1fr; }
+  .service-card { flex: 0 0 100%; }
 
   .about-grid { grid-template-columns: 1fr; gap: 36px; }
 
