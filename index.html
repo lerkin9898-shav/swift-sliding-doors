@@ -327,7 +327,7 @@
             <p>I genuinely enjoy this work. The moment I love most is when you open the door yourself after the repair. A moment ago you were struggling with it, and suddenly it glides smoothly. You smile and say "wow, thank you!" That moment still makes me happy every single time. To me, that is worth everything.</p>
             <p>With over 8 years of hands-on experience, we have fixed hundreds of sliding doors across Treasure Coast and Palm Beach. We know Florida's specific challenges: salt air, humidity, heat, and hurricane-impact requirements.</p>
           </div>
-          <button class="about-read-more" id="aboutReadMoreBtn" onclick="(function(){var d=document.getElementById('aboutExpandable'),b=document.getElementById('aboutReadMoreBtn');if(d.style.display==='none'){d.style.display='block';b.innerHTML='<i class=\'fa fa-chevron-up\'></i> Read Less';}else{d.style.display='none';b.innerHTML='<i class=\'fa fa-chevron-down\'></i> Read More';}})()" aria-expanded="false"><i class="fa fa-chevron-down"></i> Read More</button>
+          <button class="about-read-more" id="aboutReadMoreBtn" onclick="(function(){var d=document.getElementById('aboutExpandable'),b=document.getElementById('aboutReadMoreBtn');if(d.style.display==='none'){d.style.display='block';b.innerHTML='<i class=\'fa fa-chevron-up\'></i> Read Less';}else{d.style.display='none';b.innerHTML='<i class=\'fa fa-chevron-down\'></i> Read More';setTimeout(function(){b.scrollIntoView({behavior:'smooth',block:'nearest'});},50);}})()" aria-expanded="false"><i class="fa fa-chevron-down"></i> Read More</button>
           <div class="about-highlights">
             <div class="about-highlight">
               <i class="fa fa-circle-check" aria-hidden="true"></i>
@@ -394,6 +394,8 @@
           Swift Sliding Doors Service Zone
         </div>
       </div>
+
+      <p class="areas-not-listed" data-aos="fade-up">Don't see your area? We probably cover it too. <a href="#contact">Contact us</a> and we'll let you know.</p>
 
 
     </div>

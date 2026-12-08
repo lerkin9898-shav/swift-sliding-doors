@@ -687,6 +687,17 @@ section { padding: 100px 0; }
 /* === AREAS === */
 #areas { background: var(--dark-2); }
 
+.areas-not-listed {
+  text-align: center;
+  color: var(--gray);
+  font-size: 0.95rem;
+  margin-top: 20px;
+}
+.areas-not-listed a {
+  color: var(--red-light);
+  font-weight: 600;
+}
+
 /* Map container */
 .areas-map-wrap {
   position: relative;
@@ -1606,7 +1617,7 @@ section { padding: 100px 0; }
 
 @media (max-width: 768px) {
   section { padding: 70px 0; }
-  #hero { padding-top: 10px; }
+  #hero { padding-top: 10px; min-height: auto; padding-bottom: 48px; }
 
   .nav-contact { display: none; }
   .mobile-menu-btn { display: flex; }
